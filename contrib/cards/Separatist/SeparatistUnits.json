@@ -88,18 +88,18 @@
       ],
       "commands": [
         {
-          "name": "Trained In Your Jedi Arts",
-          "image": "https://steamusercontent-a.akamaihd.net/ugc/59218081131526384/C4406A3487D2E58D1AF4962B9A306EC5882596CC/",
+          "name": "I'll Do it Myself!",
+          "image": "https://steamusercontent-a.akamaihd.net/ugc/15891905199014084776/E70951C31E286BCF03E7D6BB08ED6DA6C96D9701/",
           "pip": 1
         },
         {
-          "name": "Supreme Commander",
-          "image": "https://steamusercontent-a.akamaihd.net/ugc/59218081131525863/124C8C8CAA960D6680FD429BD85DA760AFD9040A/",
+          "name": "Pincer Attack",
+          "image": "https://steamusercontent-a.akamaihd.net/ugc/13331811042949504722/5032E1A16107F4D2C8DA6FE2C3AA707D5EB55EDD/",
           "pip": 2
         },
         {
-          "name": "Crush Them!",
-          "image": "https://steamusercontent-a.akamaihd.net/ugc/59218081131524786/7D9A98904E7D5F80F9590AAA5EDF107F2B95623A/",
+          "name": "Full Throttle",
+          "image": "https://steamusercontent-a.akamaihd.net/ugc/17267278540148426820/E310561126BE74D0A9CB502C551C8DF2D76E7B1A/",
           "pip": 3
         },
         {
@@ -140,8 +140,8 @@
       ],
       "commands": [
         {
-          "name": "Trained In Your Jedi Arts",
-          "image": "https://steamusercontent-a.akamaihd.net/ugc/59218081131526384/C4406A3487D2E58D1AF4962B9A306EC5882596CC/",
+          "name": "Trained in Your Jedi Arts",
+          "image": "https://steamusercontent-a.akamaihd.net/ugc/11841679467163445808/24C6A8AB0E5E086AA9ADF40E91E3E737B4A809C6/",
           "pip": 1
         },
         {
@@ -196,7 +196,7 @@
           "pip": 1
         },
         {
-          "name": "Double The Fall",
+          "name": "Double the Fall",
           "image": "https://steamusercontent-a.akamaihd.net/ugc/59218081131525177/CD39DEA23EB51B132F1263FEF158FBED10C5C32A/",
           "pip": 2
         },
@@ -214,7 +214,7 @@
     },
     {
       "name": "T-Series Tactical Droid",
-      "title": "Programmed For Strategy",
+      "title": "Programmed for Strategy",
       "image": "https://steamusercontent-a.akamaihd.net/ugc/59218081131433848/B4160FE013FB7B00BA8A6DE876F507A667602F6A/",
       "size": "small",
       "type": "Droid Trooper",
@@ -372,7 +372,7 @@
       ],
       "commands": [
         {
-          "name": "We Shall Start With Revenge",
+          "name": "We Shall Start with Revenge",
           "image": "https://steamusercontent-a.akamaihd.net/ugc/10750064270635517385/492A552BB4056A4CBF9CD01FB5195521104C9F9E/",
           "pip": 1
         }
@@ -443,7 +443,7 @@
       ],
       "commands": [
         {
-          "name": "Duel Of The Fates",
+          "name": "Duel of the Fates",
           "image": "https://steamusercontent-a.akamaihd.net/ugc/59218081131525195/991D793228F9D99D199201EEF560C5A4F294C4C1/",
           "pip": 1
         },
@@ -483,7 +483,7 @@
           "pip": 1
         },
         {
-          "name": "I am Fear",
+          "name": "I Am Fear",
           "image": "https://steamusercontent-a.akamaihd.net/ugc/59218081131525215/8F52AEE8AA429791E8333BC3F3F8B89E6157246B/",
           "pip": 2
         },
@@ -868,7 +868,7 @@
       "minis": [
         {
           "bundle": "https://steamusercontent-a.akamaihd.net/ugc/16432158164944196/4594ADE002844CEEB6FB9A75E17AA802FCAE89FF/",
-          "secondary": "https://steamusercontent-a.akamaihd.net/ugc/2491139050708070994/E763691AC8C24925DA2CA117DE90A54BAC836230/"
+          "secondary": "https://raw.githubusercontent.com/ironsquadronfr-hub/swl-assets/main/assets/lm_432_crab_droid_mat_metal_v1.unity3d"
         }
       ]
     },
@@ -927,6 +927,7 @@
       "image": "https://steamusercontent-a.akamaihd.net/ugc/15356261010346172115/9FCE0FB0F62A9381DF3CE2F786DBC749CB2A8FFF/",
       "size": "epic",
       "type": "Repulsor Vehicle",
+      "hover": "ground",
       "points": 165,
       "speed": 1,
       "upgrades": {
@@ -946,7 +947,7 @@
       ]
     },
     {
-      "name": "Persuader-Class Tank Droid",
+      "name": "Persuader-class Tank Droid",
       "displayName": "Persuader Tank",
       "image": "https://steamusercontent-a.akamaihd.net/ugc/59218081131496505/E6D1491724153DE1BE82FA00B4630DC24E9877ED/",
       "size": "snail",
@@ -969,7 +970,7 @@
       ]
     },
     {
-      "name": "Persuader-Class Tank Droid",
+      "name": "Persuader-class Tank Droid",
       "title": "Prototype Tank Droid",
       "displayName": "Prototype Tank Droid",
       "image": "https://steamusercontent-a.akamaihd.net/ugc/59218081131496505/E6D1491724153DE1BE82FA00B4630DC24E9877ED/",

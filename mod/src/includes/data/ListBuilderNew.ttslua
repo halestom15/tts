@@ -669,14 +669,31 @@ function listImportFieldChanged(_, text, id)
   __listImportText = text
   _refreshListImportButton()
   if text ~= previous .. '\n' then return end
-  if not _isWholeJsonObject(previous) then return end
+  -- A pasted list arrives line by line and opens with '{', so a newline after
+  -- an unfinished list is the paste going on. Text that does not open with
+  -- '{' (a sentence typed into the field) can never become a list: Enter
+  -- there used to add a line and say nothing, so it is imported, and refused
+  -- with a message, instead.
+  if not _isWholeJsonObject(previous) and not previous:match('^%s*[^%s{]') then
+    return
+  end
 
-  -- Enter: take the newline back out of the field, then load.
+  -- Enter: take the newline back out of the field, then load (or explain).
   __listImportText = previous
   __listImportSuppress = true
   self.UI.setAttribute(id or 'listToImport', 'text', previous)
   Wait.frames(function() __listImportSuppress = false end, 2)
   importFromText(nil, previous)
+end
+
+-- Longshanks shows a list's line breaks as "||" in its list window, so a
+-- pretty-printed list (LegionHQ's) copied from there is no longer JSON:
+-- `{ ||     "author": "Legion HQ", ||`. A space in their place gives the
+-- list back; inside a card name it only adds spaces, which the card lookup
+-- ignores (CardNames). 705 of the 715 broken lists harvested from Longshanks
+-- (Nov. 2026) read again; the rest were cut short by Longshanks.
+function repairLongshanksList(text)
+  return (text:gsub('||', ' '))
 end
 
 function importFromText(_, text)
@@ -685,6 +702,9 @@ function importFromText(_, text)
   -- defensively and do nothing at all when there is no list to load.
   if text == nil or text == '' then return end
   local ok, data = pcall(function() return JSON.decode(text) end)
+  if (not ok or type(data) ~= 'table') and text:find('||', 1, true) then
+    ok, data = pcall(function() return JSON.decode(repairLongshanksList(text)) end)
+  end
   if not ok or type(data) ~= 'table' then
     broadcastToAll('List import: that text is not a valid list.', {0.9, 0.4, 0.4})
     return
